@@ -433,6 +433,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2265-partition-array-according-to-given-pivot](https://github.com/probodhs08/LeetCode/tree/master/2265-partition-array-according-to-given-pivot) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/probodhs08/LeetCode/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2288-count-operations-to-obtain-zero](https://github.com/probodhs08/LeetCode/tree/master/2288-count-operations-to-obtain-zero) |
+| [2295-replace-elements-in-an-array](https://github.com/probodhs08/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/probodhs08/LeetCode/tree/master/2324-find-triangular-sum-of-an-array) |
 | [2343-count-unguarded-cells-in-the-grid](https://github.com/probodhs08/LeetCode/tree/master/2343-count-unguarded-cells-in-the-grid) |
 | [2402-meeting-rooms-iii](https://github.com/probodhs08/LeetCode/tree/master/2402-meeting-rooms-iii) |
@@ -696,6 +697,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2277-count-equal-and-divisible-pairs-in-an-array](https://github.com/probodhs08/LeetCode/tree/master/2277-count-equal-and-divisible-pairs-in-an-array) |
 | [2280-count-good-triplets-in-an-array](https://github.com/probodhs08/LeetCode/tree/master/2280-count-good-triplets-in-an-array) |
 | [2292-counting-words-with-a-given-prefix](https://github.com/probodhs08/LeetCode/tree/master/2292-counting-words-with-a-given-prefix) |
+| [2295-replace-elements-in-an-array](https://github.com/probodhs08/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/probodhs08/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2307-replace-non-coprime-numbers-in-array](https://github.com/probodhs08/LeetCode/tree/master/2307-replace-non-coprime-numbers-in-array) |
 | [2308-divide-array-into-equal-pairs](https://github.com/probodhs08/LeetCode/tree/master/2308-divide-array-into-equal-pairs) |
@@ -1701,6 +1703,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/probodhs08/LeetCode/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/probodhs08/LeetCode/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/probodhs08/LeetCode/tree/master/2274-keep-multiplying-found-values-by-two) |
+| [2295-replace-elements-in-an-array](https://github.com/probodhs08/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/probodhs08/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2308-divide-array-into-equal-pairs](https://github.com/probodhs08/LeetCode/tree/master/2308-divide-array-into-equal-pairs) |
 | [2356-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/probodhs08/LeetCode/tree/master/2356-largest-combination-with-bitwise-and-greater-than-zero) |
